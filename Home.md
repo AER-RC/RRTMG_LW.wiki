@@ -13,7 +13,7 @@ Key features of RRTMG\_LW are:
 * Performs radiative transfer for a single (diffusivity) angle (angle = 53 deg; secant angle = 1.66) and improves accuracy in profiles with high water by varying the angle in some bands as a function of total column water
 * Coding has been reformatted to use many `FORTRAN90` features
 * Model able to run either as a column model or as a callable subroutine
-* Fluxes calculated by RRTMG_LW agree with those computed by LBLRTM within 1.0 W m<sup>2</sup> at all levels, and the computed cooling rates generally agree to within 0.1 K day<sup>-1</sup> in the troposphere and 0.3 K day<sup>-1</sup> in the stratosphere
+* Fluxes calculated by RRTMG_LW agree with those computed by LBLRTM within 1.0 W m<sup>-2</sup> at all levels, and the computed cooling rates generally agree to within 0.1 K day<sup>-1</sup> in the troposphere and 0.3 K day<sup>-1</sup> in the stratosphere
 * Water clouds:
   * The optical properties of water clouds are calculated for each spectral band from the Hu and Stamnes parameterization.  The optical depth,  single-scattering albedo, and asymmetry parameter are parameterized as a function of cloud equivalent radius and liquid water path.
   * Reference: Hu, Y. X., and K. Stamnes, An accurate parameterization of the radiative properties of water clouds suitable for use in climate models.  *J. Climate*, Vol. 6, 728-742, 1993. 
