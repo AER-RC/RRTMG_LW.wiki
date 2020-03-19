@@ -5,7 +5,23 @@ RRTMG\_LW is a radiative transfer model that utilizes the correlated-*k* approac
 Key features of RRTMG\_LW are:
 
 * Absorption coefficient data for the *k*-distributions are obtained directly from the line-by-line radiative transfer model, [LBLRTM](http://rtweb.aer.com/lblrtm_frame.html), which has been extensively validated against observations, principally at the ARM SGP site. Data are consistent with those used in RRTM_LW_v3.0.1, which is described on [its RTWeb site](http://rtweb.aer.com/rrtm_whats_new.html), and differences between RRTMG and RRTM have their own [Wiki page](https://github.com/AER-RC/RRTMG_LW/wiki/RRTMG_LW-vs.-RRTM_LW).
-* Fluxes and heating rates can be calculated over sixteen contiguous bands in the longwave (10-3250 cm<sup>-1</sup>, or 3.08-1000 microns). The individual band ranges (in wavenumbers, cm<sup>-1</sup>) are: 10-350, 350-500, 500-630, 630-700, 700-820, 820-980, 980-1080, 1080-1180, 1180-1390, 1390-1480, 1480-1800, 1800-2080, 2080-2250, 2250-2380, 2380-2600, and 2600-3250.
+* Fluxes and heating rates can be calculated over sixteen contiguous bands in the longwave (10-3250 cm<sup>-1</sup>, or 3.08-1000 microns). The individual band ranges (in wavenumbers, cm<sup>-1</sup>) are: 
+ 1. 10-350
+ 2. 350-500
+ 3. 500-630
+ 4. 630-700 
+ 5. 700-820 
+ 6. 820-980 
+ 7. 980-1080 
+ 8. 1080-1180 
+ 9. 1180-1390 
+ 10. 1390-1480 
+ 11. 1480-1800 
+ 12. 1800-2080 
+ 13. 2080-2250 
+ 14. 2250-2380 
+ 15. 2380-2600
+ 16. 2600-3250.
 * When results are integrated over the full longwave spectrum, the 2600-3250 cm<sup>-1</sup> band includes a small adjustment to add the contribution over the spectral interval from 3250 cm<sup>-1</sup> to infinity.
 * Modeled molecular absorbers are water vapor, carbon dioxide, ozone, nitrous oxide, methane, oxygen, nitrogen and several halocarbons (CFC-11, CFC-12, CFC-22, and CCL4)
 * Uses reduced set of *g*-intervals (140) for integration over absorption in each band relative to full set of *g*-intervals used in RRTM_LW (256)
