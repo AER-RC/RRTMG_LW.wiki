@@ -1,6 +1,6 @@
 RRTMG\_LW is a radiative transfer model that utilizes the correlated-*k* approach to calculate longwave fluxes and heating rates efficiently and accurately for application to GCMs.
 
-![Clear sky comparison of the latest version of RRTMG_LW relative to LBLRTM.](http://rtweb.aer.com/images/rrtmg_lw_v4.0.2_lbl_v6.gif)*Clear sky comparison of the latest version of RRTMG_LW relative to LBLRTM.*
+![Clear sky comparison of the latest version of RRTMG_LW relative to LBLRTM.](http://rtweb.aer.com/images/rrtmg_lw_v4.0.2_lbl_v6.gif "Clear sky comparison of the latest version of RRTMG_LW relative to LBLRTM.")
 
 Key features of RRTMG\_LW are:
 
