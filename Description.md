@@ -2,9 +2,11 @@ RRTMG\_LW is a radiative transfer model that utilizes the correlated-*k* approac
 
 ![Clear sky comparison of the latest version of RRTMG_LW relative to LBLRTM.](http://rtweb.aer.com/images/rrtmg_lw_v4.0.2_lbl_v6.gif "Clear sky comparison of the latest version of RRTMG_LW relative to LBLRTM.")
 
+## Key Features
+
 Key features of RRTMG\_LW are:
 
-* Absorption coefficient data for the *k*-distributions are obtained directly from the line-by-line radiative transfer model, [LBLRTM](http://rtweb.aer.com/lblrtm_frame.html), which has been extensively validated against observations, principally at the ARM SGP site. Data are consistent with those used in RRTM_LW_v3.0.1, which is described on [its RTWeb site](http://rtweb.aer.com/rrtm_whats_new.html), and differences between RRTMG and RRTM have their own [Wiki page](https://github.com/AER-RC/RRTMG_LW/wiki/RRTMG_LW-vs.-RRTM_LW).
+* Absorption coefficient data for the *k*-distributions are obtained directly from the line-by-line radiative transfer model, [LBLRTM](http://rtweb.aer.com/lblrtm_frame.html), which has been extensively validated against observations, principally at the ARM SGP site. Data are consistent with those used in RRTM_LW_v3.0.1, which is described on [its RTWeb site](http://rtweb.aer.com/rrtm_whats_new.html).
 * Fluxes and heating rates can be calculated over sixteen contiguous bands in the longwave (10-3250 cm<sup>-1</sup>, or 3.08-1000 microns). The individual band ranges (in wavenumbers, cm<sup>-1</sup>) are: 
  1. 10-350
  2. 350-500
@@ -40,3 +42,16 @@ Key features of RRTMG\_LW are:
   * Aerosol absorption in the longwave can be included by providing the bulk aerosol optical depth at the mid-point of each spectral band.
 * Absorption coefficients and other initialization data can be optionally input through a netCDF data file. This feature was developed and provided by Patrick Hofmann and Robert Pincus of NOAA.
 * An optional feature is available to calculate the change in upward flux by layer as a function of surface temperature. This can be used to approximate adjustments in upward flux caused only by a change in surface temperature in a GCM at time intervals between full radiation calls. This is derived using the pre-calculated derivative of the Planck function with respect to temperature.
+
+## RRTMG\_LW vs. RRTM\_LW
+
+Key differences between RRTMG_LW and RRTM_LW are:
+
+* RRTMG_LW uses reduced set of *g*-intervals (140) for integration over absorption in each band relative to full set of *g*-intervals used in RRTM_LW (256).
+* RRTMG_LW includes McICA (Monte-Carlo Independant Column Approximation) capability to represent sub-grid cloud variability with random, maximum-random and maximum options for cloud overlap; References: Barker et al. (2003), Pincus et al., *JGR*, (2003); RRTM_LW does not have McICA, but it does include representations for random and maximum-random cloud overlap.
+* RRTMG_LW performs radiative transfer only for a single (diffusivity) angle (angle = 53 deg; secant angle = 1.66) and varies this angle to improve accuracy in profiles with high water; RRTM_LW can use multiple angles for radiative transfer
+* RRTMG_LW coding has been reformatted to use many `FORTRAN90` features.
+* RRTMG_LW includes aerosol absorption capability.
+* RRTMG_LW can be used as a callable subroutine and adapted for use within global or regional models.
+* RRTMG_LW can optionally read the required input data either from a netCDF file or from the original RRTM_LW source data statements.
+* RRTMG_LW can provide the change in upward flux with respect to surface temperature, dF/dT, by layer for total sky and clear sky.
