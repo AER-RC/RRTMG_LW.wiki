@@ -3,28 +3,14 @@
 | Institution | Location |  Model(s) | Notes |
 | :--- | :--- | :--- | :--- |
 | ECMWF (European Centre for Medium-Range Weather Forecasts) | Reading, UK | Integrated Forecast System (IFS), ERA40 Reanalysis | <ul><li>Began operational use of LW on 27 June 2000 (version prior to LW_v2.0)</li><li>Began operational use of LW and SW with McICA on 5 June 2007</li><li>Upgrade to v4.84 in progress as of April 2010</li></ul> |
-    
-2. MPI (Max Planck Institute), Hamburg, Germany
-        ** ECHAM5 **
-        Began operational use of LW in 2002 (prior to LW_v2.0 from ECMWF),
-        Upgrade to v4.84 in progress as of April 2010
-3. NCEP (National Centers for Environmental Prediction)
-        ** Global Forecast System (GFS) **
-        Began operational use of RRTMG_LW at 12Z on 28 August 2003,
-        Began operational use of RRTMG_SW at 12Z on 27 July 2010
-        Climate Forecast System (CFS)
-        Began operational use of LW in 2004,
-        Update to include SW and newer LW expected in September 2010
-        North American Mesoscale Forecast System (NAM)
-        Began operational use of LW and SW in August 2014
-        Rapid Refresh Forecast Model (RAP)
-        Began operational use of LW and SW in 2014
-        High-Resolution Rapid Refresh Model (HRRR)
-        Began operational use of LW and SW in April 2014
-        Hurricane Weather Research and Forecasting Model (HWRF)
-        Began operational use of LW and SW in HWRF_v3.7 in 2015
-    NCAR (National Center for Atmospheric Research)
-        Weather Research and Forecasting Model (WRF-ARW)
+| MPI (Max Planck Institute) | Hamburg, Germany | ECHAM5 | <ul><li>Began operational use of LW in 2002 (prior to LW_v2.0 from ECMWF)</li><li>Upgrade to v4.84 in progress as of April 2010</li></ul> |
+| NCEP (National Centers for Environmental Prediction) | | <ul><li>Global Forecast System (GFS)</li><li>Climate Forecast System (CFS)</li><li>North American Mesoscale Forecast System (NAM)</li><li>Rapid Refresh Forecast Model (RAP)</li><li>High-Resolution Rapid Refresh Model (HRRR)</li><li>Hurricane Weather Research and Forecasting Model (HWRF)</li></ul> | <ul><li>GFS</li><ul><li>Began operational use of RRTMG_LW at 12Z on 28 August 2003</li><li>Began operational use of RRTMG_SW at 12Z on 27 July 2010</li></ul><li>CFS</li><ul><li>Began operational use of LW in 2004</li><li>Update to include SW and newer LW expected in September 2010</li></ul><li>NAM</li><ul><li>Began operational use of LW and SW in August 2014</li></ul><li>RAP</li><ul><li>Began operational use of LW and SW in 2014</li></ul><li>HRRR</li><ul><li>Began operational use of LW and SW in April 2014</li></ul><li>HWRF</li><ul>Began operational use of LW and SW in HWRF_v3.7 in 2015</ul> |
+        
+        
+        
+        
+        
+| NCAR (National Center for Atmospheric Research) | | Weather Research and Forecasting Model (WRF-ARW) | 
         Released as LW and SW radiation option in WRF_v3.1 in April 2009
         Community Atmosphere Model (CAM5)
         CAM5 released with RRTMG/McICA (LW and SW) on 25 June 2010
