@@ -31,7 +31,7 @@ Key features of RRTMG\_LW are:
 * When results are integrated over the full longwave spectrum, the 2600-3250 cm<sup>-1</sup> band includes a small adjustment to add the contribution over the spectral interval from 3250 cm<sup>-1</sup> to infinity.
 * Modeled molecular absorbers are water vapor, carbon dioxide, ozone, nitrous oxide, methane, oxygen, nitrogen and several halocarbons (CFC-11, CFC-12, CFC-22, and CCL4)
 * Uses reduced set of *g*-intervals (140) for integration over absorption in each band relative to full set of *g*-intervals used in RRTM_LW (256)
-* Includes McICA (Monte-Carlo Independant Column Approximation) capability to represent sub-grid cloud variability with random, maximum-random and maximum options for cloud overlap; References: Barker et al. (2003); Pincus et al., *JGR*, (2003); Oreopoulos *et al.*, *ACP*, (2012)
+* Includes McICA (Monte-Carlo Independant Column Approximation) capability to represent sub-grid cloud variability with random, maximum-random, maximum, exponential, and exponential-random options for cloud overlap; the exponential and exponential-random methods allow specification of the required decorrelation length as a constant or as a variable that varies as a function of latitude and day of the year; References: Barker _et al._ (2003); Pincus _et al._, _JGR_, (2003); Oreopoulos _et al._, _ACP_, (2012)
 * Performs radiative transfer for a single (diffusivity) angle (angle = 53&deg; secant angle = 1.66) and improves accuracy in profiles with high water by varying the angle in some bands as a function of total column water
 * Coding has been reformatted to use many FORTRAN90 features
 * Model able to run either as a column model or as a callable subroutine
@@ -52,8 +52,8 @@ Key features of RRTMG\_LW are:
 Key differences between RRTMG_LW and RRTM_LW are:
 
 * RRTMG_LW uses reduced set of *g*-intervals (140) for integration over absorption in each band relative to full set of *g*-intervals used in RRTM_LW (256).
-* RRTMG_LW includes McICA (Monte-Carlo Independant Column Approximation) capability to represent sub-grid cloud variability with random, maximum-random and maximum options for cloud overlap; References: Barker *et al.* (2003), Pincus et al., *JGR*, (2003); RRTM_LW does not have McICA, but it does include representations for random and maximum-random cloud overlap.
-* RRTMG_LW performs radiative transfer only for a single (diffusivity) angle (angle = 53 deg; secant angle = 1.66) and varies this angle to improve accuracy in profiles with high water; RRTM_LW can use multiple angles for radiative transfer
+* RRTMG_LW includes McICA (Monte-Carlo Independant Column Approximation) capability to represent sub-grid cloud variability with random, maximum-random, maximum, exponential, and exponential-random options for cloud overlap; References: Barker _et al._ (2003); Pincus _et al._, _JGR_, (2003); Oreopoulos _et al._, _ACP_, (2012); RRTM_LW does not have McICA, but it does include representations for random and maximum-random cloud overlap. 
+* RRTMG_LW performs radiative transfer only for a single (diffusivity) angle (angle = 53&deg; secant angle = 1.66) and varies this angle to improve accuracy in profiles with high water; RRTM_LW can use multiple angles for radiative transfer
 * RRTMG_LW coding has been reformatted to use many FORTRAN90 features.
 * RRTMG_LW includes aerosol absorption capability.
 * RRTMG_LW can be used as a callable subroutine and adapted for use within global or regional models.
