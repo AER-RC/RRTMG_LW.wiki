@@ -6,7 +6,7 @@ RRTMG\_LW is a radiative transfer model that utilizes the correlated-*k* approac
 
 Key features of RRTMG\_LW are:
 
-* Absorption coefficient data for the *k*-distributions are obtained directly from the line-by-line radiative transfer model, [LBLRTM](http://rtweb.aer.com/lblrtm_frame.html), which has been extensively validated against observations, principally at the ARM SGP site. Data are consistent with those used in RRTM_LW_v3.0.1, which is described on [its RTWeb site](http://rtweb.aer.com/rrtm_whats_new.html).
+* Absorption coefficient data for the *k*-distributions are obtained directly from the line-by-line radiative transfer model, [LBLRTM](https://github.com/AER-RC/LBLRTM), which has been extensively validated against observations, principally at the ARM SGP site. Data are consistent with those used in RRTM_LW_v3.0.1, which is described on [its RTWeb site](http://rtweb.aer.com/rrtm_whats_new.html).
 * Fluxes and heating rates can be calculated over sixteen contiguous bands in the longwave (10-3250 cm<sup>-1</sup>, or 3.08-1000 microns). The individual band ranges (in wavenumbers, cm<sup>-1</sup>) are:
 
 | Band | _v<sub>1</sub>_ | _v<sub>2</sub>_ |
