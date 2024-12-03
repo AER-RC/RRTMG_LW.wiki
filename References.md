@@ -1,3 +1,7 @@
+# Software Reference
+RRTMG_LW. (2000). RRTM (Longwave) for General Circulation Models. Developed by E.J. Mlawer, M.J. Iacono, and S.A. Clough [Software]. Atmospheric and Environmental Research, Radiation and Climate Group. Available from https://github.com/AER-RC/RRTMG_LW
+
+# Principal References
 * Pincus, R., et al., Radiative flux and forcing parameterization error in aerosol-free clear skies, _Geophys. Res. Lett._, 42, 5485-5492, doi:10.1002/2015GL064291, 2015.
 
 * Oreopoulos, L., E. Mlawer, J. Delamere, T. Shippert, J. Cole, B. Fomin, M. Iacono, Z. Jin, J. Li, J. Manners, P. Raisanen, F. Rose, Y. Zhang, M.J. Wilson, and W.B. Rossow, The Continual Intercomparison of Radiation Codes: Results from Phase I, _J. Geophys. Res._, 117, D06118, doi:10.1029/2011JD016821, 2012.
